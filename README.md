@@ -19,13 +19,9 @@
   <img src="./docs/images/fihriya.webp" width="100%" alt="Fihriya with a sample paper: the orchestrator sums up a review, and the Team tab asks whether to revise, accept or stop" />
 </p>
 
-<p align="center">
-  <a href="./docs/images/fihriya-film.mp4">
-    <img src="./docs/images/fihriya-film.jpg" width="100%" alt="Watch the film: why I built Fihriya, in one minute" />
-  </a>
-</p>
+Why I built Fihriya, in one minute (with sound):
 
-<p align="center"><a href="./docs/images/fihriya-film.mp4"><strong>Watch the film</strong></a> (1 minute, with sound)</p>
+https://github.com/user-attachments/assets/27f27922-e8e6-428e-bf79-6c5c29f202b7
 
 Fihriya is a free, open source Mac app for writing research papers with AI agents. One agent finds the sources, one writes and one reviews. You talk to an orchestrator that leads them, and you make every decision.
 
