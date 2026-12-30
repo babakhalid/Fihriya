@@ -1,0 +1,21 @@
+{
+  "name": "@fihriya/source-control-tanstack-source",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./shared/definition": "./src/shared/definition.ts",
+    "./server/driver": "./src/server/driver.ts"
+  },
+  "dependencies": {
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/shared": "workspace:*",
+    "@fihriya/source-control-core": "workspace:*",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/vitest": "catalog:",
+    "@fihriya/source-control-testing": "workspace:*",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

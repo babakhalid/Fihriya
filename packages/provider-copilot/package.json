@@ -1,0 +1,24 @@
+{
+  "name": "@fihriya/provider-copilot",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./client": "./src/client.ts",
+    "./settings": "./src/settings.ts",
+    "./server": "./src/server.ts"
+  },
+  "dependencies": {
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/provider-acp": "workspace:*",
+    "@fihriya/provider-core": "workspace:*",
+    "@fihriya/shared": "workspace:*",
+    "@microsoft/copilot-sdk": "2.0.16",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/vitest": "catalog:",
+    "@fihriya/provider-testing": "workspace:*",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

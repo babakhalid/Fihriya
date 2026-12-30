@@ -1,0 +1,26 @@
+{
+  "name": "@fihriya/provider-testing",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./adapterContract": "./src/adapterContract.ts",
+    "./adapterHarness": "./src/adapterHarness.ts",
+    "./fakeCli": "./src/fakeCli.ts",
+    "./replayGate": "./src/replayGate.ts",
+    "./replayTranscript": "./src/replayTranscript.ts",
+    "./replayWorkspace": "./src/replayWorkspace.ts",
+    "./TestProviderHost": "./src/TestProviderHost.ts"
+  },
+  "dependencies": {
+    "@effect/platform-node": "catalog:",
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/provider-core": "workspace:*",
+    "@fihriya/shared": "workspace:*",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/vitest": "catalog:",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

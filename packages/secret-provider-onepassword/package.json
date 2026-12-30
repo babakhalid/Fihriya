@@ -1,0 +1,22 @@
+{
+  "name": "@fihriya/secret-provider-onepassword",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./shared/definition": "./src/shared/definition.ts",
+    "./server/driver": "./src/server/driver.ts"
+  },
+  "dependencies": {
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/provider-core": "workspace:*",
+    "@fihriya/secret-provider-core": "workspace:*",
+    "@fihriya/shared": "workspace:*",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "catalog:",
+    "@effect/vitest": "catalog:",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}

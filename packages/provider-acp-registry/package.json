@@ -1,0 +1,30 @@
+{
+  "name": "@fihriya/provider-acp-registry",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./client": "./src/client.ts",
+    "./settings": "./src/settings.ts",
+    "./server": "./src/server.ts",
+    "./server/driver": "./src/server/driver.ts",
+    "./testing": "./src/testing.ts",
+    "./server/AcpRegistrySupport": "./src/server/AcpRegistrySupport.ts",
+    "./server/AcpRegistryRuntimeCoordinator": "./src/server/AcpRegistryRuntimeCoordinator.ts"
+  },
+  "dependencies": {
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/provider-acp": "workspace:*",
+    "@fihriya/provider-core": "workspace:*",
+    "@fihriya/shared": "workspace:*",
+    "@noble/hashes": "catalog:",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "catalog:",
+    "@effect/vitest": "catalog:",
+    "@fihriya/provider-testing": "workspace:*",
+    "@types/node": "catalog:",
+    "effect-acp": "workspace:*",
+    "vite-plus": "catalog:"
+  }
+}

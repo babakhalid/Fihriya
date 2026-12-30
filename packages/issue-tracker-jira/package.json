@@ -1,0 +1,21 @@
+{
+  "name": "@fihriya/issue-tracker-jira",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./server/driver": "./src/server/driver.ts"
+  },
+  "dependencies": {
+    "@fihriya/contracts": "workspace:*",
+    "@fihriya/source-control-core": "workspace:*",
+    "effect": "catalog:",
+    "remark-gfm": "catalog:",
+    "remark-parse": "catalog:",
+    "unified": "catalog:"
+  },
+  "devDependencies": {
+    "@effect/vitest": "catalog:",
+    "@types/node": "catalog:",
+    "vite-plus": "catalog:"
+  }
+}
