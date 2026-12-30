@@ -19,6 +19,14 @@
   <img src="./docs/images/fihriya.webp" width="100%" alt="Fihriya with a sample paper: the orchestrator sums up a review, and the Team tab asks whether to revise, accept or stop" />
 </p>
 
+<p align="center">
+  <a href="./docs/images/fihriya-film.mp4">
+    <img src="./docs/images/fihriya-film.jpg" width="100%" alt="Watch the film: why I built Fihriya, in one minute" />
+  </a>
+</p>
+
+<p align="center"><a href="./docs/images/fihriya-film.mp4"><strong>Watch the film</strong></a> (1 minute, with sound)</p>
+
 Fihriya is a free, open source Mac app for writing research papers with AI agents. One agent finds the sources, one writes and one reviews. You talk to an orchestrator that leads them, and you make every decision.
 
 ## What it does
@@ -67,7 +75,7 @@ See [Development](./docs/development.md) for the checks, the tests and the Mac b
 
 ## The name
 
-Fihriya honours Fatima al-Fihriya. By tradition, she founded al-Qarawiyyin in Fez in the ninth century, often called the world's oldest university still open.
+Fihriya honours Fatima al-Fihriya. By tradition, she founded al-Qarawiyyin in Fez, Morocco, in the ninth century, often called the world's oldest university still open.
 
 ## Licence and credits
 
